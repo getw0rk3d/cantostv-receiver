@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.6.25",
-  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.25/CantosTV.apk",
-  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.25",
-  "releaseNotes": "A movie or episode now uses one connection of your plan instead of two. Opening a movie page left an extra connection open, which counted as another screen."
+  "latestVersion": "1.6.26",
+  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.26/CantosTV.apk",
+  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.26",
+  "releaseNotes": "Your provider's list of who is watching now shows this app as CantosTV-Phone instead of VLC. Live channels also get a player setting that keeps the picture from freezing."
 }
