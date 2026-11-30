@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.6.23",
-  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.23/CantosTV.apk",
-  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.23",
-  "releaseNotes": "When a channel can't play while the channel list is open, the message now fits above the list and no longer covers the back and full-screen buttons."
+  "latestVersion": "1.6.24",
+  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.24/CantosTV.apk",
+  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.24",
+  "releaseNotes": "Fixed: the channel list in the player could show only the playing channel, with empty space above it, when the list was short (for example a search with only a few results)."
 }
