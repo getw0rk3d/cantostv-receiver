@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.6.27",
-  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.27/CantosTV.apk",
-  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.27",
-  "releaseNotes": "Movies open faster: the details show right away and More like this is ready sooner. When a film ends, its More like this screen is already filled in."
+  "latestVersion": "1.6.28",
+  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.28/CantosTV.apk",
+  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.28",
+  "releaseNotes": "Shows open with a proper loading screen, and the next-episode countdown is now one card that no longer covers the player controls."
 }
