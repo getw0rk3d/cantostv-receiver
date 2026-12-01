@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.6.26",
-  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.26/CantosTV.apk",
-  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.26",
-  "releaseNotes": "Your provider's list of who is watching now shows this app as CantosTV-Phone instead of VLC. Live channels also get a player setting that keeps the picture from freezing."
+  "latestVersion": "1.6.27",
+  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.27/CantosTV.apk",
+  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.27",
+  "releaseNotes": "Movies open faster: the details show right away and More like this is ready sooner. When a film ends, its More like this screen is already filled in."
 }
