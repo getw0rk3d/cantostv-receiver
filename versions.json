@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.6.28",
-  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.28/CantosTV.apk",
-  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.28",
-  "releaseNotes": "Shows open with a proper loading screen, and the next-episode countdown is now one card that no longer covers the player controls."
+  "latestVersion": "1.6.29",
+  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.29/CantosTV.apk",
+  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.29",
+  "releaseNotes": "When a movie ends, More like this now fills the screen: the picks sit at the bottom and the selected one shows big above them. Pressing Cancel on the next-episode countdown keeps the show in Continue Watching."
 }
