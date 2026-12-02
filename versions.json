@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.6.29",
-  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.29/CantosTV.apk",
-  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.29",
-  "releaseNotes": "When a movie ends, More like this now fills the screen: the picks sit at the bottom and the selected one shows big above them. Pressing Cancel on the next-episode countdown keeps the show in Continue Watching."
+  "latestVersion": "1.6.30",
+  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.30/CantosTV.apk",
+  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.30",
+  "releaseNotes": "Live TV has a new guide: every channel shows what is on with a progress ring, and the preview and the player show the show on now, the minutes left and what comes next. Home now opens with your Live TV channels at the top."
 }
