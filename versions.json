@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.6.30",
-  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.30/CantosTV.apk",
-  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.30",
-  "releaseNotes": "Live TV has a new guide: every channel shows what is on with a progress ring, and the preview and the player show the show on now, the minutes left and what comes next. Home now opens with your Live TV channels at the top."
+  "latestVersion": "1.6.31",
+  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.31/CantosTV.apk",
+  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.31",
+  "releaseNotes": "New quick tips show how to get the most out of the app (see them again any time in Settings > About). Continue Watching keeps the show at the front when you back out of the next-episode countdown or leave during the end credits, on all your devices. Lengths now read the same everywhere, like 1 h 52 min."
 }
