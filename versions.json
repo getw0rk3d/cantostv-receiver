@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.6.31",
-  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.31/CantosTV.apk",
-  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.31",
-  "releaseNotes": "New quick tips show how to get the most out of the app (see them again any time in Settings > About). Continue Watching keeps the show at the front when you back out of the next-episode countdown or leave during the end credits, on all your devices. Lengths now read the same everywhere, like 1 h 52 min."
+  "latestVersion": "1.6.32",
+  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.32/CantosTV.apk",
+  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.32",
+  "releaseNotes": "Film pages now say Resume, with a bar and the time left, and Start over plays from the beginning. 16:9 and 4:3 now reshape the picture, the audio list shows the language playing, and two subtitles with the same name are numbered. The sleep timer shows the time left, and choosing the next episode while paused now plays it."
 }
