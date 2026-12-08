@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.6.32",
-  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.32/CantosTV.apk",
-  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.32",
-  "releaseNotes": "Film pages now say Resume, with a bar and the time left, and Start over plays from the beginning. 16:9 and 4:3 now reshape the picture, the audio list shows the language playing, and two subtitles with the same name are numbered. The sleep timer shows the time left, and choosing the next episode while paused now plays it."
+  "latestVersion": "1.6.33",
+  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.33/CantosTV.apk",
+  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.33",
+  "releaseNotes": "Send to my TV: the list of your TVs now updates by itself. Open CantosTV on a TV while the list is open and within seconds it says CantosTV is open on that TV, no need to close the list. On tablets, Live TV has a Search folders box above the folder list (accents are ignored)."
 }
