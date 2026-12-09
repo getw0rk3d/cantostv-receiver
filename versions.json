@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.6.33",
-  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.33/CantosTV.apk",
-  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.33",
-  "releaseNotes": "Send to my TV: the list of your TVs now updates by itself. Open CantosTV on a TV while the list is open and within seconds it says CantosTV is open on that TV, no need to close the list. On tablets, Live TV has a Search folders box above the folder list (accents are ignored)."
+  "latestVersion": "1.6.34",
+  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.34/CantosTV.apk",
+  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.34",
+  "releaseNotes": "New: Your TVs, in Sync my account. See every TV signed in to your account and sign one out from your phone, right away or in 24 hours (for example a TV at a friend's house), or take an old one off the list. The Cast list no longer offers TVs you have not used in 60 days, and CantosTV is open on this TV is now right even when the TV's clock is off."
 }
