@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.6.34",
-  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.34/CantosTV.apk",
-  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.34",
-  "releaseNotes": "New: Your TVs, in Sync my account. See every TV signed in to your account and sign one out from your phone, right away or in 24 hours (for example a TV at a friend's house), or take an old one off the list. The Cast list no longer offers TVs you have not used in 60 days, and CantosTV is open on this TV is now right even when the TV's clock is off."
+  "latestVersion": "1.6.35",
+  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.35/CantosTV.apk",
+  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.35",
+  "releaseNotes": "The player remembers the audio language you pick, for each show and each film: the next episode, the next visit and after a restart (Latino and Spain Spanish are kept apart). With the phone turned sideways every screen now fits: Settings and its pages, the series page shows the episodes beside the show, the player's settings, audio and subtitle panel sits beside the picture, and Search shows results while you type. Pop-ups cover the whole screen, and Home's banner shows the film's wide picture."
 }
