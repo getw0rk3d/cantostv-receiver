@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.6.35",
-  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.35/CantosTV.apk",
-  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.35",
-  "releaseNotes": "The player remembers the audio language you pick, for each show and each film: the next episode, the next visit and after a restart (Latino and Spain Spanish are kept apart). With the phone turned sideways every screen now fits: Settings and its pages, the series page shows the episodes beside the show, the player's settings, audio and subtitle panel sits beside the picture, and Search shows results while you type. Pop-ups cover the whole screen, and Home's banner shows the film's wide picture."
+  "latestVersion": "1.6.36",
+  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.36/CantosTV.apk",
+  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.36",
+  "releaseNotes": "Episodes now have their own picture, name and description, even where the provider sends only \"Episode 3\". In the player, the Episodes tab looks like the show page: one season at a time, a picture for each episode and the one playing marked, and its search finds episodes by name in every season. The player's title and the resume question show the episode's real name."
 }
