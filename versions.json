@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.6.37",
-  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.37/CantosTV.apk",
-  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.37",
-  "releaseNotes": "New in Settings: pick the audio language films and shows start in (Automatic, Spanish or English), hide or reorder the rows on Home, give each Kids profile a bedtime and a daily limit, and turn on alerts for new episodes of the shows you follow. After 3 episodes in a row or 4 hours without a touch, the player asks 'Are you still watching?' and stops if nobody answers (you can turn this off). Changing the aspect ratio no longer flashes odd frames, and Fill now fills the screen on live channels too."
+  "latestVersion": "1.6.38",
+  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.38/CantosTV.apk",
+  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.38",
+  "releaseNotes": "Fill in the player's Aspect Ratio menu now shows the whole picture stretched to the screen, the same as on the TV and Windows apps. Before, it cut off the top and bottom of live channels, films and shows with the phone held sideways, and most of the sides when held upright."
 }
