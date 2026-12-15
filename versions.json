@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.6.38",
-  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.38/CantosTV.apk",
-  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.38",
-  "releaseNotes": "Fill in the player's Aspect Ratio menu now shows the whole picture stretched to the screen, the same as on the TV and Windows apps. Before, it cut off the top and bottom of live channels, films and shows with the phone held sideways, and most of the sides when held upright."
+  "latestVersion": "1.6.39",
+  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.39/CantosTV.apk",
+  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.39",
+  "releaseNotes": "Fill in the player's Aspect Ratio menu now fills the whole screen with the picture: black bands that are part of a film, episode or channel (a wide film, an old 4:3 cartoon) are left out. Subtitles stay on screen, and in Fill, 16:9 and 4:3 they sit at the bottom of the picture as it is shown."
 }
