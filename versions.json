@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.6.40",
-  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.40/CantosTV.apk",
-  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.40",
-  "releaseNotes": "Automatic brightness in the player and in Multi-Screen. The brightness slider now has an AUTO button that follows the light around you. Tap it to keep the brightness you have now, or drag the slider or swipe to pick your own; it stays until you close the app. Leaving the player gives your phone its own brightness back, and a swipe now starts from the brightness on screen instead of jumping to 100%."
+  "latestVersion": "1.6.41",
+  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.41/CantosTV.apk",
+  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.41",
+  "releaseNotes": "Fill in the player's Aspect Ratio menu now fills the screen as soon as you pick it. Before, on a film or episode that starts in a dark scene, Fill kept the black bands for up to a minute and then changed by itself."
 }
