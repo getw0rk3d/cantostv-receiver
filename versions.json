@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.6.42",
-  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.42/CantosTV.apk",
-  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.42",
-  "releaseNotes": "The aspect ratio you pick in the player (Fill, 16:9, 4:3) now stays when you switch to another app and come back. It goes back to Fit when you close the player."
+  "latestVersion": "1.6.43",
+  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.43/CantosTV.apk",
+  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.43",
+  "releaseNotes": "Live TV has a full TV guide (the Guide button): the next 24 hours of every channel. Searching now also finds shows in the guide: type wwe to see when it is on and on which channels, then tap to watch it or set a reminder. New in Settings > Playback: Play in the background keeps the sound going with the phone locked, with pause and next on the lock screen, and Picture-in-picture is now a setting. The screen can sleep while a video is paused, and turning the phone upright no longer stretches the picture."
 }
