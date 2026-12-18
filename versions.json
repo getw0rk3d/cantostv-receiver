@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.6.41",
-  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.41/CantosTV.apk",
-  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.41",
-  "releaseNotes": "Fill in the player's Aspect Ratio menu now fills the screen as soon as you pick it. Before, on a film or episode that starts in a dark scene, Fill kept the black bands for up to a minute and then changed by itself."
+  "latestVersion": "1.6.42",
+  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.42/CantosTV.apk",
+  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.42",
+  "releaseNotes": "The aspect ratio you pick in the player (Fill, 16:9, 4:3) now stays when you switch to another app and come back. It goes back to Fit when you close the player."
 }
