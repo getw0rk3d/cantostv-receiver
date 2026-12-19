@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.6.43",
-  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.43/CantosTV.apk",
-  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.43",
-  "releaseNotes": "Live TV has a full TV guide (the Guide button): the next 24 hours of every channel. Searching now also finds shows in the guide: type wwe to see when it is on and on which channels, then tap to watch it or set a reminder. New in Settings > Playback: Play in the background keeps the sound going with the phone locked, with pause and next on the lock screen, and Picture-in-picture is now a setting. The screen can sleep while a video is paused, and turning the phone upright no longer stretches the picture."
+  "latestVersion": "1.6.44",
+  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.44/CantosTV.apk",
+  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.44",
+  "releaseNotes": "Remind me every time: hold a show in the guide or in search results and pick it, and we remind you whenever it is on, on any channel. Settings > Reminders lists your reminders and the shows you follow. Home has a new On now row with your reminders and favourite channels. Search by voice with the microphone button on Search and Live TV. The player's Channels list now opens on the folder of the channel you are watching, also when you started it from Search, and the clear button empties the search box after a voice or recent search."
 }
