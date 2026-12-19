@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.6.44",
-  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.44/CantosTV.apk",
-  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.44",
-  "releaseNotes": "Remind me every time: hold a show in the guide or in search results and pick it, and we remind you whenever it is on, on any channel. Settings > Reminders lists your reminders and the shows you follow. Home has a new On now row with your reminders and favourite channels. Search by voice with the microphone button on Search and Live TV. The player's Channels list now opens on the folder of the channel you are watching, also when you started it from Search, and the clear button empties the search box after a voice or recent search."
+  "latestVersion": "1.6.45",
+  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.45/CantosTV.apk",
+  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.45",
+  "releaseNotes": "CantosTV on your car screen with Android Auto: favourites, recent channels, Continue Watching, Live TV folders and channel search. The picture plays when the car is stopped; while it moves you hear the sound and can still change channel. The first time, tap Picture when parked on the car screen and allow it on the phone. Live TV has a Resync button and catches up by itself when it falls behind. Movies and series have Audio and Subtitles choices. CantosTV shows in Android Auto once Unknown sources is on in its developer settings."
 }
