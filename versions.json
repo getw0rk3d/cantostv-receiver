@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.6.46",
-  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.46/CantosTV.apk",
-  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.46",
-  "releaseNotes": "Search now shows every channel carrying a show at once, no need to hold. Live TV has a new Sports button with the games of the day. Save titles to Watch later, with their own row on Home. Pause live TV and pick up where you paused. Movie and series pages show the cast (pick a name to see their other titles) and the rest of a collection. Settings: Your month shows what you watched, Night mode audio evens out loud and quiet parts, and Send crash reports. Translate an online subtitle into your language. A home-screen widget, app shortcuts and a Quick Settings tile. When you are offline, a notice opens your downloads. Notices from CantosTV now show in the app."
+  "latestVersion": "1.6.47",
+  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.47/CantosTV.apk",
+  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.47",
+  "releaseNotes": "Able to watch videos with no issues."
 }
