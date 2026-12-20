@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.6.45",
-  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.45/CantosTV.apk",
-  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.45",
-  "releaseNotes": "CantosTV on your car screen with Android Auto: favourites, recent channels, Continue Watching, Live TV folders and channel search. The picture plays when the car is stopped; while it moves you hear the sound and can still change channel. The first time, tap Picture when parked on the car screen and allow it on the phone. Live TV has a Resync button and catches up by itself when it falls behind. Movies and series have Audio and Subtitles choices. CantosTV shows in Android Auto once Unknown sources is on in its developer settings."
+  "latestVersion": "1.6.46",
+  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.46/CantosTV.apk",
+  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.46",
+  "releaseNotes": "Search now shows every channel carrying a show at once, no need to hold. Live TV has a new Sports button with the games of the day. Save titles to Watch later, with their own row on Home. Pause live TV and pick up where you paused. Movie and series pages show the cast (pick a name to see their other titles) and the rest of a collection. Settings: Your month shows what you watched, Night mode audio evens out loud and quiet parts, and Send crash reports. Translate an online subtitle into your language. A home-screen widget, app shortcuts and a Quick Settings tile. When you are offline, a notice opens your downloads. Notices from CantosTV now show in the app."
 }
