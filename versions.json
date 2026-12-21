@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.6.48",
-  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.48/CantosTV.apk",
-  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.48",
-  "releaseNotes": "Car screen: the picture now fills the whole screen, and the buttons hide after 6 seconds (tap the picture to show or hide them). Another app's sound no longer stops the video: live TV keeps playing without sound and movies or episodes pause, then carry on when that app is done (new car setting). Keep watching now shows on the Movies or Series tab."
+  "latestVersion": "1.6.49",
+  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.49/CantosTV.apk",
+  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.49",
+  "releaseNotes": "Car screen: send a search, a channel, a movie or a series from the phone to the car screen (a series keeps playing the next episodes). What you watch on the car screen now saves to Continue Watching and syncs while you drive. Online subtitles in Spanish or English on the car screen. Live TV comes back after the phone pauses it, big folders no longer crash, and recent searches are kept. Search and Live TV: pick a State or Country to find channels."
 }
