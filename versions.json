@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.6.49",
-  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.49/CantosTV.apk",
-  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.49",
-  "releaseNotes": "Car screen: send a search, a channel, a movie or a series from the phone to the car screen (a series keeps playing the next episodes). What you watch on the car screen now saves to Continue Watching and syncs while you drive. Online subtitles in Spanish or English on the car screen. Live TV comes back after the phone pauses it, big folders no longer crash, and recent searches are kept. Search and Live TV: pick a State or Country to find channels."
+  "latestVersion": "1.6.50",
+  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.50/CantosTV.apk",
+  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.50",
+  "releaseNotes": "A big update! Your teams: real game times, results, standings and an alert when a game is close. Watch a movie together with somebody in another home. New colors, your own lists, a lock by age, scenes after the credits, Ads? on live TV, messages on your TV, and Ask for a title when something is missing. Everything is explained in Settings, About, Tips and how-to."
 }
