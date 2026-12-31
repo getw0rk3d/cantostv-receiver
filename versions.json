@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.6.55",
-  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.55/CantosTV.apk",
-  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.55",
-  "releaseNotes": "Forgot a movie's name? In Search, write what happens in it and we find it. Movie too dark? The picture button has three brighter steps. Follow WWE like a team: Raw, SmackDown and NXT with their channels. Home counts the days to the big nights, like the Super Bowl. Pause your TV from this phone's lock screen. What we are repairing right now says so. The app no longer closes during big movies. If a video's language has no sound, the app moves to one that does. All of it is explained in Settings > About > Tips and how-to."
+  "latestVersion": "1.6.56",
+  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.56/CantosTV.apk",
+  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.56",
+  "releaseNotes": "On the car screen, a movie or episode whose language has no sound now moves to one that does, instead of loading forever."
 }
