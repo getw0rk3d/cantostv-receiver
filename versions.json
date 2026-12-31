@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.6.56",
-  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.56/CantosTV.apk",
-  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.56",
-  "releaseNotes": "On the car screen, a movie or episode whose language has no sound now moves to one that does, instead of loading forever."
+  "latestVersion": "1.6.57",
+  "downloadUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/download/v1.6.57/CantosTV.apk",
+  "releasePageUrl": "https://github.com/getw0rk3d/cantostv-receiver/releases/tag/v1.6.57",
+  "releaseNotes": "Saw a poster? The camera button in Search finds the movie. Subtitles late or early? Under Subtitles, tap the line when you hear it and they line up. Hold a show in the TV guide to see when it is on again. Your city's local channels can have their own row on Home. Your team's live score on the lock screen, and a notice when the second half starts. Follow all the playoffs of a league. And fix a TV of yours from this phone, even far away: Account > Your TVs. All of it is explained in Settings > About > Tips and how-to."
 }
